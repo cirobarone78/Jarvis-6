@@ -79,6 +79,7 @@ JarvisGUI/FaceRecogGUI/videoss/
 JarvisGUI/.qtcreator/
 JarvisGUI/FaceRecogGUI/.qtcreator/
 JarvisGUI/LoginUI/.qtcreator/
+**/.qtcreator/
 
 
 # Ignore development files
