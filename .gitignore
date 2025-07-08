@@ -77,6 +77,8 @@ Utube_Videos_Downloaded/
 JarvisGUI/FaceRecogGUI/faceImages/
 JarvisGUI/FaceRecogGUI/videoss/
 JarvisGUI/.qtcreator/
+JarvisGUI/FaceRecogGUI/.qtcreator/
+JarvisGUI/LoginUI/.qtcreator/
 
 
 # Ignore development files
