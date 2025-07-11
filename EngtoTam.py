@@ -1,7 +1,5 @@
 import speech_recognition as sr
-
 from googletrans import Translator
-
 
 def tamil_speech_to_text():
     recognizer = sr.Recognizer()
@@ -20,10 +18,6 @@ def tamil_speech_to_text():
         print("Sorry, I couldn't understand what you said.")
     except sr.RequestError as e:
         print("Could not request results from Google Speech Recognition service; {0}".format(e))
-
-
-
-
 
 def translate_tamil_to_english(text):
     translator = Translator()
