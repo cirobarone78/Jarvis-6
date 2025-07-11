@@ -5,8 +5,8 @@ def send_email(receiver_email, subject, body):
     # SMTP Configuration
     smtp_server = 'smtp.gmail.com'
     port = 587
-    sender_email = 'harikesangm@gmail.com'
-    password = 'xrno tcjy isgw asxy'
+    sender_email = 'yourmailid@gmail.com' #replace your mail id
+    password = 'your_generated_app_password'
 
     # Send email
     try:
