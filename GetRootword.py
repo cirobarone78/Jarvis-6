@@ -1,7 +1,7 @@
 import nltk
 from nltk.corpus import wordnet
 from nltk.corpus import stopwords
-from nltk.tokenize import word_tokenize  # Import word_tokenize
+from nltk.tokenize import word_tokenize  
 
 
 
