@@ -13,28 +13,10 @@ def os_open(app):
     time.sleep(1)
 
     pg.hotkey('win','up')
-    # time.sleep(3)
-
-    # screen_width, screen_height = pg.size()
-
-    # # Define the coordinates of the top-right corner
-    # top_right_x = screen_width - 1  # 0-indexed, so we subtract 1
-    # top_right_y = 0
-
-
-    # time.sleep(2)
-    # # Perform a click at the top-right corner
-    # pg.click(top_right_x-1, top_right_y-1,duration=2)
-
+    
 def close_application(app):
     running_processes = psutil.process_iter()
     for process in running_processes:
-        # if (app in process.name()):
-        #     print("kbevfnaneklncw :",process.pid)
-
-        # print(process.pid, process.name())
-
-
         ratio = fuzz.ratio((process.name()).replace(".exe",""), app)
         if ratio >= 70:  # You can adjust the threshold as needed
             pname = process.name()
