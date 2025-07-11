@@ -24,8 +24,6 @@ def show_animation():
     pygame.mixer.music.play()
     pygame.mixer.music.set_volume(1.0)
 
-    # Your animation code here
-    # For simplicity, I'll just print a message
     print("Animation triggered!")
 
 def main():
