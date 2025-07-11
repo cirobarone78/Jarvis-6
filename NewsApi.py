@@ -15,7 +15,7 @@ def speak(text):
     engine.runAndWait()
 
 def main():
-    api_key = "567b4da061f64fdaa90e93bc2950c537"
+    api_key = "NEWS_API"
 
     # Enter the news source you want to fetch news from
     news_source = "the-hindu"  # Example: "bbc-news", "cnn", "the-verge", etc.
