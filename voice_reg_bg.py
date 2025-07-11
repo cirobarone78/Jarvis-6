@@ -36,10 +36,6 @@ def listen():
             speak("Sorry, I am facing some technical issues.")
             return ""
 
-def process_command(command):
-    # Process the command here
-    pass
-
 if __name__ == "__main__":
     speak("Hello! I am your desktop voice assistant.")
     while True:
