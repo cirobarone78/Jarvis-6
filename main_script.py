@@ -1,5 +1,5 @@
 import sys
-sys.path.append('D:/BSc CSD Sem 6/')  # Replace 'D:/BSc CSD Sem 6/' with the actual directory path
+sys.path.append('D:/Path/')  # Replace 'Path' with the actual directory path
 
 import my_module
 
