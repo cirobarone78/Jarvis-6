@@ -1,28 +1,3 @@
-# import sounddevice as sd
-# import numpy as np
-# import time
-# import sys
-#
-# def detect_snapping():
-#     print("Listening for snapping sound...")
-#     duration = 10  # seconds
-#     start_time = time.time()
-#
-#     def callback(indata, frames, time, status):
-#         volume_norm = np.linalg.norm(indata) * 10
-#         if volume_norm > 5:  # Adjust threshold as needed
-#             print("Snapping detected!")
-#             sys.exit()
-#
-#     with sd.InputStream(callback=callback):
-#         while time.time() - start_time < duration:
-#             pass
-#
-#     print("No snapping detected.")
-#
-# if __name__ == "__main__":
-#     detect_snapping()
-
 import cv2
 import pyautogui
 
