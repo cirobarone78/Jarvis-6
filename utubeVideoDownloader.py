@@ -1,22 +1,3 @@
-# from pytube import YouTube
-#
-# def download_video(url, save_path):
-#     try:
-#         yt = YouTube(url)
-#         stream = yt.streams.get_highest_resolution()
-#         stream.download(save_path)
-#         print("Download completed successfully.")
-#     except Exception as e:
-#         print(f"An error occurred: {str(e)}")
-#
-# def main():
-#     url = input("Enter the URL of the video: ")
-#     save_path = input("Enter the path to save the video: ")
-#     download_video(url, save_path)
-#
-# if __name__ == "__main__":
-#     main()
-
 
 from pytube import YouTube
 
