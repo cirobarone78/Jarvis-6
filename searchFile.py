@@ -10,5 +10,3 @@ def open_windows_search(name):
         pg.press('enter')
     except Exception as e:
         print("Error:", e)
-
-#
