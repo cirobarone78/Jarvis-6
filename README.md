@@ -63,7 +63,7 @@ Key dependencies include:
 ### 1. Initial Setup
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone <https://github.com/harriik/Jarvis.git>
 cd jarvis-ai-assistant
 
 # Install dependencies
@@ -163,10 +163,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Inspired by Marvel's JARVIS AI assistant
 - Built with Python and open-source libraries
 - Thanks to the computer vision and speech recognition communities
-
-## 📞 Support
-
-For support, email [your-email] or create an issue in the GitHub repository.
 
 ## 🔮 Future Enhancements
 
