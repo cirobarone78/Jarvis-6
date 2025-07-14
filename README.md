@@ -80,7 +80,7 @@ python jarvisMAIN.py
 4. Configure voice settings and preferences
 
 ### 3. Login
-<img width="947" height="688" alt="image" src="https://github.com/user-attachments/assets/77bf3034-f61a-433d-a6ba-939dd06f50aa" />
+<img width="930" height="640" alt="image" src="https://github.com/user-attachments/assets/77bf3034-f61a-433d-a6ba-939dd06f50aa" />
 
 - Use face recognition for quick login
 - Alternative: Username/password authentication
