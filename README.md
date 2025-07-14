@@ -1,5 +1,3 @@
-![JARVIS AI Assistant](banner.png)
-
 # JARVIS - Personal AI Assistant
 
 A comprehensive Python-based AI assistant inspired by Tony Stark's JARVIS, featuring voice recognition, face recognition, GUI interface, and various automation capabilities.
